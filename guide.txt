@@ -1,0 +1,3 @@
+gemini chat bot api key = AIzaSyBJl7Ake5GnFMmb2FqCByrnFDx430RQstc
+
+gemini ai chat bot api key = AIzaSyDzjoXdGSCGj9awl0vgCQa1JFfeI5XYaiI
